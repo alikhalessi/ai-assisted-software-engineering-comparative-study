@@ -40,6 +40,7 @@ The observed cases motivate explicit data assumptions, testable specifications a
 - [Methodology and provenance](docs/methodology.md)
 - [Results and limitations](docs/results-and-limitations.md)
 - [Reproducibility and next study](docs/reproducibility.md)
+- [Methodological foundations and selected reading](docs/research-foundations.md)
 
 ## Author and AI disclosure
 
