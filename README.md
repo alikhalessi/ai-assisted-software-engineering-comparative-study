@@ -1,4 +1,4 @@
-# AI-assisted software engineering — comparative experience study
+# AI-assisted software engineering - comparative experience study
 
 **Vibe Coding · God Mode prompting · Specification-Driven Development (SDD)**
 
@@ -44,6 +44,6 @@ The observed cases motivate explicit data assumptions, testable specifications a
 
 ## Author and AI disclosure
 
-Ali Khalessi — individual student project. ChatGPT contributed substantially to code, tests, agent instructions and documentation; human direction and review are distinguished from manual code authorship. Original source records are retained by the author, subject to rights and access constraints. No restricted teaching material, original prompts, internal course records or application code is included here.
+Ali Khalessi - individual student project. ChatGPT contributed substantially to code, tests, agent instructions and documentation; human direction and review are distinguished from manual code authorship. Original source records are retained by the author, subject to rights and access constraints. No restricted teaching material, original prompts, internal course records or application code is included here.
 
 [Research profile](https://github.com/alikhalessi) · [ORCID](https://orcid.org/0009-0002-3151-4605)
