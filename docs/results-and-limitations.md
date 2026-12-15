@@ -30,3 +30,20 @@ These are the three shared guest-browser checks recorded on 14 October 2026. The
 | Incomplete security and usability testing | No comprehensive assurance claim |
 
 The findings are descriptive. A future study should distinguish the method's effects from developer learning, prompt differences, model variation and evolving requirements.
+
+## Visual summary of the common browser checks
+
+```mermaid
+flowchart LR
+  A["Vibe Coding: 2 of 3"]
+  B["God Mode: 3 of 3"]
+  C["SDD: 3 of 3"]
+  D["Common historical suite: three guest-browser checks"] --> A
+  D --> B
+  D --> C
+  A --> N["Descriptive observations only"]
+  B --> N
+  C --> N
+```
+
+All three methods passed their independent TypeScript and build checks. The diagram shows the same three browser scenarios, not a score for overall quality or productivity. No new test run was performed.
